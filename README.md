@@ -1,5 +1,9 @@
 # Emberfall Wardens — Turn-Based Tactics
 
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/fitriadin/emberfall-wardens/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/fitriadin/emberfall-wardens/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
 A complete turn-based tactics campaign that runs in a desktop browser from
 plain static files: no build step, no network requests, no downloads.
 Command Mira's wardens across five chapters of grid battlefields and break
@@ -81,5 +85,5 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Built for [make.fun](https://make.fun/r/{referral_code}) — the best
+Built for [make.fun](https://make.fun/r/3jqkx1q8) — the best
 turn-based tactics game bounty.
