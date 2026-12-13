@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Wardens — Turn-Based Tactics</title>
+<meta name="description" content="A complete turn-based tactics campaign in the browser: five chapters, six unit classes, terrain cover, flanking, damage forecasts and an enemy AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark" aria-hidden="true">✦</span>
+      <div>
+        <h1>Emberfall Wardens</h1>
+        <p>Turn-based tactics · five chapters · no downloads</p>
+      </div>
+    </div>
+    <div id="chapter-banner">
+      <strong id="chapter-title">Chapter 1 · The Ashen Ford</strong>
+      <span id="objective">Rout the rust: defeat every enemy.</span>
+    </div>
+    <div id="top-actions">
+      <button id="btn-help" type="button">? Help</button>
+      <button id="btn-sound" type="button" aria-pressed="false">♪ Sound on</button>
+      <button id="btn-menu" type="button">☰ Campaign</button>
+    </div>
+  </header>
+
+  <div id="turn-strip" aria-label="Turn order">
+    <span id="round-label">Round 1</span>
+    <span id="phase-label">Your move</span>
+    <ol id="turn-order"></ol>
+    <span id="army-counts"></span>
+  </div>
+
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="864" height="648"
+        aria-label="Tactics board: click a highlighted tile to move, click a marked enemy to attack"></canvas>
+      <div id="board-hint">Select a tile to move · red rings are targets · forecast shows before you commit</div>
+      <div id="overlay" hidden></div>
+    </section>
+
+    <aside id="panel">
+      <section id="unit-card" aria-label="Selected unit"></section>
+      <section id="forecast" aria-label="Combat forecast" hidden></section>
+      <section id="actions" aria-label="Actions"></section>
+      <section id="terrain-card" aria-label="Terrain"><b>Terrain</b> — hover a tile: pinewood is cover, high ground hits harder, shrines heal, vents burn.</section>
+      <section id="log-wrap" aria-label="Battle log">
+        <h2>Battle log</h2>
+        <ol id="log"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="controls-bar">
+    <span><kbd>Click</kbd> move / attack</span>
+    <span><kbd>←↑↓→</kbd> cursor</span>
+    <span><kbd>Enter</kbd> confirm</span>
+    <span><kbd>A</kbd> attack</span>
+    <span><kbd>Q</kbd> ability</span>
+    <span><kbd>Space</kbd> wait</span>
+    <span><kbd>Esc</kbd> undo / cancel</span>
+    <span><kbd>H</kbd> help</span>
+  </footer>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
